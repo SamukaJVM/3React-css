@@ -1,5 +1,6 @@
 import './App.css'
 import MyComponent from './assets/components/MyComponent'
+import Title from './assets/components/Title';
 
 function App() {
   const n = 15;
@@ -34,6 +35,9 @@ function App() {
         <h2 className={redTitle ? "red-title" : "title"}>
           Este título vai ter uma classe dinâmica
         </h2>
+        {/* CSS modules */}
+        <Title />
+        <h1 className="title">Este não recebe título do CSS modules</h1>
       </div>
     </>
   )
