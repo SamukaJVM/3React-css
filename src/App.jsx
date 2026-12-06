@@ -3,6 +3,7 @@ import MyComponent from './assets/components/MyComponent'
 
 function App() {
   const n = 15;
+  const redTitle = true;
 
   return (
     <>
@@ -28,6 +29,10 @@ function App() {
         </h2>
         <h2 style={n < 10 ? { color: "purple" } : { color: "magenta" }}>
           CSS dinâmico 2
+        </h2>
+        {/* classe dinâmica */}
+        <h2 className={redTitle ? "red-title" : "title"}>
+          Este título vai ter uma classe dinâmica
         </h2>
       </div>
     </>
