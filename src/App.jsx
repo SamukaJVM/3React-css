@@ -2,6 +2,7 @@ import './App.css'
 import MyComponent from './assets/components/MyComponent'
 
 function App() {
+  const n = 15;
 
   return (
     <>
@@ -21,6 +22,13 @@ function App() {
         >
           Este elemento foi estilizado inline
         </p>
+        {/* Dinâmico css */}
+        <h2 style={n > 10 ? { color: "purple" } : { color: "magenta" }}>
+          CSS dinâmico
+        </h2>
+        <h2 style={n < 10 ? { color: "purple" } : { color: "magenta" }}>
+          CSS dinâmico 2
+        </h2>
       </div>
     </>
   )
